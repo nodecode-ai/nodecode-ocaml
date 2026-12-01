@@ -1,0 +1,16 @@
+(library
+ (name nodecode)
+ (public_name nodecode)
+ (libraries
+  yojson
+  uri
+  http
+  cohttp
+  cohttp-eio
+  eio
+  tls
+  tls-eio
+  ca-certs
+  mirage-crypto-rng.unix
+  domain-name
+  base64))

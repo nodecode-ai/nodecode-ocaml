@@ -1,0 +1,4 @@
+(executables
+ (names list_models mcp_tools chat_cyber)
+ (optional)
+ (libraries nodecode eio eio_main yojson))
